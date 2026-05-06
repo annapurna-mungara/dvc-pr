@@ -1,5 +1,5 @@
 outs:
-- md5: 7f28ef894fb43d53bb32a4deb83d6eae
-  size: 63
+- md5: 83d8d0d776b83d6b9d17db721e4a1b1f
+  size: 53
   hash: md5
   path: student_score.csv
